@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: faqItem
+name: FAQ Item
+icon: chevron-down
+parameters:
+  - id: contentGroup
+    name: Content
+    type: group
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - question
+        - answer
+  - id: question
+    name: Question
+    type: text
+    guidance: The question shown in the accordion header
+    localizable: true
+  - id: answer
+    name: Answer
+    type: text
+    guidance: The answer revealed when the item is expanded
+    typeConfig:
+      multiline: true
+    localizable: true
+categoryId: f131d88f-05d5-4b45-ac10-22456aebedb2
+description: A single expandable FAQ question and answer
+previewImageUrl: https://i.imgur.com/Ky5YjUI.png
+useTeamPermissions: true
+slots: []
+titleParameter: question
+canBeComposition: false
+created: '2026-12-08T17:52:53.592267+00:00'
+updated: '2026-12-08T18:05:13.940047+00:00'

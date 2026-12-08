@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: navigationLink
+name: Navigation Link
+icon: link
+parameters:
+  - id: contentGroup
+    name: Link
+    type: group
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - linkText
+        - linkUrl
+  - id: linkText
+    name: Link Text
+    type: text
+    guidance: The text displayed for the navigation link
+    localizable: true
+  - id: linkUrl
+    name: Link URL
+    type: link
+    guidance: The destination URL for the navigation link
+categoryId: 71244a75-2906-47dc-bf08-ecb810656b7a
+description: A header link. Add Navigation Links to its Submenu slot to make it a dropdown (one level deep).
+previewImageUrl: https://i.imgur.com/2FVsZ3M.png
+useTeamPermissions: true
+slots:
+  - id: links
+    name: Submenu
+    allowedComponents:
+      - navigationLink
+    inheritAllowedComponents: false
+    patternsInAllowedComponents: false
+titleParameter: linkText
+canBeComposition: false
+created: '2026-12-08T17:52:52.304043+00:00'
+updated: '2026-12-08T18:05:17.738727+00:00'

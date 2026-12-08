@@ -1,0 +1,107 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: articleAuthor
+name: Article Author
+icon: user-list
+parameters:
+  - id: contentGroup
+    name: Author
+    type: group
+    guidance: Who wrote the article.
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - avatar
+        - name
+        - bio
+  - id: avatar
+    name: Avatar
+    type: asset
+    guidance: Author profile photo
+    typeConfig:
+      allowedTypes:
+        - image
+  - id: name
+    name: Name
+    type: text
+    guidance: Author full name
+  - id: bio
+    name: Bio
+    type: richText
+    guidance: Short author biography
+    typeConfig:
+      elements:
+        builtIn:
+          - h1
+          - h2
+          - h3
+          - h4
+          - h5
+          - h6
+          - unorderedList
+          - orderedList
+          - link
+          - quote
+          - code
+          - table
+          - asset
+          - variable
+      required: false
+      formatting:
+        builtIn:
+          - bold
+          - italic
+          - underline
+          - strikethrough
+          - code
+          - superscript
+          - subscript
+      elementsConfig:
+        asset:
+          allowedTypes:
+            - image
+  - id: linksGroup
+    name: Links
+    type: group
+    guidance: Social and website links shown under the bio.
+    typeConfig:
+      collapsed: true
+      childrenParams:
+        - twitterUrl
+        - linkedinUrl
+        - websiteUrl
+  - id: twitterUrl
+    name: Twitter URL
+    type: link
+    guidance: Twitter profile URL
+  - id: linkedinUrl
+    name: LinkedIn URL
+    type: link
+    guidance: LinkedIn profile URL
+  - id: websiteUrl
+    name: Website URL
+    type: link
+    guidance: Personal or professional website URL
+  - id: labelsGroup
+    name: Labels
+    type: group
+    guidance: Fixed wording around the author block.
+    typeConfig:
+      collapsed: true
+      childrenParams:
+        - sectionTitle
+  - id: sectionTitle
+    name: Section Title
+    type: text
+    guidance: Title for the author section
+    localizable: true
+categoryId: 4c555eac-0c3e-40ac-b297-6bf564bed3ef
+description: Author information with avatar, bio, and social links
+previewImageUrl: https://i.imgur.com/RFGoNe4.png
+useTeamPermissions: true
+slots: []
+titleParameter: name
+thumbnailParameter: avatar
+canBeComposition: false
+created: '2026-12-08T17:52:51.177155+00:00'
+updated: '2026-12-08T18:05:13.579878+00:00'

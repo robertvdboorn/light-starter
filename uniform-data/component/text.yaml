@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: text
+name: Text
+icon: list
+parameters:
+  - id: contentGroup
+    name: Content
+    type: group
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - content
+  - id: content
+    name: Content
+    type: text
+    guidance: The text content
+    localizable: true
+  - id: appearanceGroup
+    name: Appearance
+    type: group
+    typeConfig:
+      collapsed: true
+      childrenParams:
+        - align
+  - id: align
+    name: Alignment
+    type: select
+    guidance: Horizontal alignment of the text.
+    typeConfig:
+      editor: segmented-control
+      options:
+        - icon: align-left
+          text: ''
+          value: left
+        - icon: align-center
+          text: ''
+          value: center
+        - icon: align-right
+          text: ''
+          value: right
+      required: false
+categoryId: f131d88f-05d5-4b45-ac10-22456aebedb2
+description: A simple text content component
+previewImageUrl: https://i.imgur.com/4AoLtuZ.png
+useTeamPermissions: true
+slots: []
+titleParameter: content
+canBeComposition: false
+created: '2026-12-08T17:52:53.117142+00:00'
+updated: '2026-12-08T18:05:15.578805+00:00'

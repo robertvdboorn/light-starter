@@ -1,0 +1,16 @@
+id: marketerAudience
+name: Marketer audience
+cap: 1
+crit:
+  op: '&'
+  type: G
+  clauses:
+  - type: QS
+    match:
+      cs: false
+      op: '='
+      rhs: marketer
+    queryName: audience
+dur: t
+description: Active while the URL has ?audience=marketer
+str: 1

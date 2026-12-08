@@ -1,0 +1,226 @@
+composition:
+  _name: Carousel
+  _id: 93002d49-0b13-4fa5-b050-af70c1df162f
+  _slug: carousel
+  type: page
+  _overrides:
+    93002d49-0b13-4fa5-b050-af70c1df162f:
+      parameters:
+        pageTitle:
+          type: text
+          locales:
+            en-US: Carousel
+    93002d49-0b13-4fa5-b050-af70c1df162f|bea24f96-81cb-4cd0-ba68-f82bcf404627:
+      slots:
+        $slotSectionItems:
+        - _id: 2ef992f8-691d-48b9-88da-46c499dc9f36
+          type: section
+          parameters:
+            title:
+              type: text
+              locales:
+                en-US: Carousel
+            variant:
+              type: select
+              value: hero
+            description:
+              type: richText
+              locales:
+                en-US:
+                  root:
+                    type: root
+                    format: ''
+                    indent: 0
+                    version: 1
+                    direction: ltr
+                    children:
+                    - type: paragraph
+                      format: ''
+                      indent: 0
+                      version: 1
+                      direction: ltr
+                      textStyle: ''
+                      textFormat: 0
+                      children:
+                      - mode: normal
+                        text: 'Each slide is its own component. In the editor, autoplay
+                          stops and the slide you work on stays in view: pick it with
+                          the SLIDES bar, the arrows and dots, or in the component
+                          tree. Select the Carousel to change autoplay, height, alignment
+                          and overlay for every slide.'
+                        type: text
+                        style: ''
+                        detail: 0
+                        format: 0
+                        version: 1
+        - _id: 45d932e6-a693-4086-97f0-2a1f6c25f583
+          type: carousel
+          parameters:
+            label:
+              type: text
+              locales:
+                en-US: Canvas editor highlights
+            autoplay:
+              type: checkbox
+              value: true
+            interval:
+              type: number
+              value: 7
+          slots:
+            slides:
+            - _id: ca26cfa1-a53e-4b71-bbc9-1578e5e47f67
+              type: carouselSlide
+              parameters:
+                title:
+                  type: text
+                  locales:
+                    en-US: Edit every slide in place
+                description:
+                  type: text
+                  locales:
+                    en-US: Click this text to change it. Use the SLIDES bar in the
+                      top-right corner to jump to another slide, or pick one in the
+                      component tree.
+                image:
+                  type: asset
+                  value:
+                  - _id: f1384e52-eb5a-4d91-a403-a9b1ebf8e8d3
+                    type: image
+                    fields:
+                      id:
+                        type: text
+                        value: b03d6df4-f821-4a6f-a90f-1da86d331aaa
+                      url:
+                        value: https://img.eu.uniform.global/p/zOXNnycQRhCxqdWrkrsaAQ/le-N3vqaSgeS5awtKTObuw-Image-Three.png
+                        type: text
+                      file:
+                        type: file
+                        value: 7ee40ee3-dc0d-44e5-ac8d-f90ae23108b4
+                      size:
+                        value: 2208534
+                        type: number
+                      title:
+                        type: text
+                        value: Image-Three.png
+                      width:
+                        value: 1536
+                        type: number
+                      height:
+                        value: 1024
+                        type: number
+                      mediaType:
+                        value: image/png
+                        type: text
+                    _source: uniform-assets
+              slots:
+                cta:
+                - _id: d2452259-ee2c-49a7-b045-fa6fa44edff6
+                  type: cta
+                  parameters:
+                    text:
+                      type: text
+                      locales:
+                        en-US: Read the articles
+                    style:
+                      type: select
+                      value: primary
+                    link:
+                      type: link
+                      value:
+                        path: /${locale}/articles
+                        type: projectMapNode
+                        nodeId: dfee8dab-fa34-42cc-bd1d-0363ea233c44
+                        projectMapId: 3828ecc0-8088-4983-a764-ba4b1092ac0a
+                        dynamicInputValues:
+                          locale: ${locale}
+            - _id: 0e89979d-45d5-4beb-ac30-8a6fe9e512b9
+              type: carouselSlide
+              parameters:
+                title:
+                  type: text
+                  locales:
+                    en-US: Change how it behaves, not the code
+                description:
+                  type: text
+                  locales:
+                    en-US: Select the Carousel to turn autoplay on, set the interval,
+                      or pick the height, alignment and overlay for all slides.
+                image:
+                  type: asset
+                  value:
+                  - _id: a8668af1-6a3d-423f-9e83-a0dab3cfc49f
+                    type: image
+                    fields:
+                      id:
+                        type: text
+                        value: 9029d3aa-40be-41e6-bb3d-a357e8714f05
+                      url:
+                        value: https://img.eu.uniform.global/p/zOXNnycQRhCxqdWrkrsaAQ/9ov9io9gTGWkWhr7zzv2WQ-Image-Four.png
+                        type: text
+                      file:
+                        type: file
+                        value: 83b01e95-786b-45f8-9437-22e1ba965b10
+                      size:
+                        value: 2249609
+                        type: number
+                      title:
+                        type: text
+                        value: Image-Four.png
+                      width:
+                        value: 1536
+                        type: number
+                      height:
+                        value: 1024
+                        type: number
+                      mediaType:
+                        value: image/png
+                        type: text
+                    _source: uniform-assets
+            - _id: 33976fe6-caeb-4a92-bfe8-8617f6227234
+              type: carouselSlide
+              parameters:
+                title:
+                  type: text
+                  locales:
+                    en-US: Show each visitor a different slide
+                description:
+                  type: text
+                  locales:
+                    en-US: Wrap a slide in a Personalization or an A/B Test to swap
+                      it per audience, or reorder the slides by dragging them in the
+                      tree.
+                image:
+                  type: asset
+                  value:
+                  - _id: db6ede91-c0c2-4537-8447-728231cd337c
+                    type: image
+                    fields:
+                      id:
+                        type: text
+                        value: a73fd4ef-3b3f-4812-bed4-e4fb630a95ce
+                      url:
+                        value: https://img.eu.uniform.global/p/zOXNnycQRhCxqdWrkrsaAQ/HxyGQLMaQnS_YdaHktiXGw-Image-Nine.png
+                        type: text
+                      file:
+                        type: file
+                        value: d284c409-a7b2-4fea-a23b-5b78c6c92a2f
+                      size:
+                        value: 1766672
+                        type: number
+                      title:
+                        type: text
+                        value: Image-Nine.png
+                      width:
+                        value: 1536
+                        type: number
+                      height:
+                        value: 1024
+                        type: number
+                      mediaType:
+                        value: image/png
+                        type: text
+                    _source: uniform-assets
+  _locales:
+  - en-US
+  _pattern: 9a0d09c6-6e05-4424-875c-fef893bc73b7
+pattern: false

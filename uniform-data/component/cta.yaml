@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: cta
+name: CTA
+icon: rectangle-rounded
+parameters:
+  - id: contentGroup
+    name: Content
+    type: group
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - text
+        - link
+  - id: text
+    name: Text
+    type: text
+    guidance: Button text that appears on the CTA
+    typeConfig:
+      required: true
+    localizable: true
+  - id: link
+    name: Link
+    type: link
+    guidance: Destination URL for the button click
+    typeConfig:
+      required: false
+  - id: appearanceGroup
+    name: Appearance
+    type: group
+    guidance: How the button looks.
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - style
+        - size
+  - id: style
+    name: Style
+    type: select
+    guidance: Visual style of the button
+    typeConfig:
+      editor: segmented-control
+      options:
+        - text: Primary
+          value: primary
+        - text: Secondary
+          value: secondary
+      required: false
+  - id: size
+    name: Size
+    type: select
+    guidance: Button size. Large suits heroes, small suits cards.
+    typeConfig:
+      editor: segmented-control
+      options:
+        - text: S
+          value: sm
+        - text: M
+          value: md
+        - text: L
+          value: lg
+      required: false
+categoryId: f131d88f-05d5-4b45-ac10-22456aebedb2
+description: A call-to-action button with customizable text and link
+previewImageUrl: https://i.imgur.com/IAYStP0.png
+useTeamPermissions: true
+slots: []
+titleParameter: text
+canBeComposition: false
+created: '2026-12-08T17:52:51.981047+00:00'
+updated: '2026-12-08T18:05:14.666003+00:00'

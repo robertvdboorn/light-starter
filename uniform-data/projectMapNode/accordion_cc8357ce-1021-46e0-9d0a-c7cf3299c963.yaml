@@ -1,0 +1,9 @@
+id: cc8357ce-1021-46e0-9d0a-c7cf3299c963
+name: Accordion
+order: 200
+path: /:locale/accordion
+type: composition
+pathSegment: accordion
+data: {}
+compositionId: 629024f4-8407-47e3-8359-22e12bed0dac
+projectMapId: 3828ecc0-8088-4983-a764-ba4b1092ac0a

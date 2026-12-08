@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: imageFeature
+name: Image Feature
+icon: view-cols
+parameters:
+  - id: contentGroup
+    name: Content
+    type: group
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - image
+        - title
+        - description
+  - id: image
+    name: Image
+    type: asset
+    guidance: Feature image or icon
+  - id: title
+    name: Title
+    type: text
+    guidance: The feature title
+    localizable: true
+  - id: description
+    name: Description
+    type: text
+    guidance: Feature description
+    typeConfig:
+      multiline: true
+    localizable: true
+categoryId: 9e341b38-52b6-4569-b24e-e945488d2ed8
+description: A feature component with image, title and description
+previewImageUrl: https://i.imgur.com/j85kHgI.png
+useTeamPermissions: true
+slots:
+  - id: cta
+    name: CTA
+    maxComponents: 1
+    minComponents: 0
+    allowedComponents:
+      - cta
+    inheritAllowedComponents: false
+titleParameter: title
+canBeComposition: false
+created: '2026-12-08T17:52:54.193645+00:00'
+updated: '2026-12-08T18:05:17.057026+00:00'

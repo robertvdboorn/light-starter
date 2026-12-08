@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: faqSection
+name: FAQ Section
+icon: comment
+parameters:
+  - id: contentGroup
+    name: Content
+    type: group
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - heading
+        - description
+  - id: heading
+    name: Heading
+    type: text
+    guidance: Main section heading displayed beside the accordion
+    localizable: true
+  - id: description
+    name: Description
+    type: text
+    guidance: Supporting text below the heading
+    typeConfig:
+      multiline: true
+    localizable: true
+  - id: layoutGroup
+    name: Layout
+    type: group
+    typeConfig:
+      collapsed: true
+      childrenParams:
+        - layout
+  - id: layout
+    name: Layout
+    type: select
+    guidance: >-
+      Side by side puts the heading next to the questions on large screens.
+      Stacked puts the heading above them.
+    typeConfig:
+      editor: segmented-control
+      options:
+        - icon: view-split
+          text: Side by side
+          value: split
+        - icon: view-list
+          text: Stacked
+          value: stacked
+      required: false
+categoryId: f131d88f-05d5-4b45-ac10-22456aebedb2
+description: Two-column FAQ section with an expandable accordion
+previewImageUrl: https://i.imgur.com/feCCdoE.png
+useTeamPermissions: true
+slots:
+  - id: items
+    name: FAQ Items
+    allowedComponents:
+      - faqItem
+      - $loop
+    allowAllComponents: false
+    inheritAllowedComponents: false
+    patternsInAllowedComponents: true
+titleParameter: heading
+canBeComposition: false
+created: '2026-12-08T17:52:53.417876+00:00'
+updated: '2026-12-08T18:05:17.030459+00:00'

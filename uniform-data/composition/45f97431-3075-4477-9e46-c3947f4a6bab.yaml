@@ -1,0 +1,108 @@
+composition:
+  _name: Home
+  _id: 45f97431-3075-4477-9e46-c3947f4a6bab
+  _slug: /
+  type: page
+  _overrides:
+    45f97431-3075-4477-9e46-c3947f4a6bab:
+      parameters:
+        pageTitle:
+          type: text
+          locales:
+            en-US: Homepage
+    45f97431-3075-4477-9e46-c3947f4a6bab|bea24f96-81cb-4cd0-ba68-f82bcf404627:
+      slots:
+        $slotSectionItems:
+        - _id: 86f36267-d257-4420-a4c3-e7e4c001a12d
+          type: section
+          parameters:
+            title:
+              type: text
+              locales:
+                en-US: Welcome to Your Sandbox
+            variant:
+              type: select
+              value: hero
+            description:
+              type: richText
+              locales:
+                en-US:
+                  root:
+                    type: root
+                    format: ''
+                    indent: 0
+                    version: 1
+                    children:
+                    - type: paragraph
+                      format: ''
+                      indent: 0
+                      version: 1
+                      children:
+                      - mode: normal
+                        text: Click directly on any text to edit it inline. Use the
+                          '+' buttons to add new components anywhere on the page.
+                          Drag components to rearrange them. Everything is editable
+                          right here in the visual interface.
+                        type: text
+                        style: ''
+                        detail: 0
+                        format: 0
+                        version: 1
+                      direction: ltr
+                      textStyle: ''
+                      textFormat: 0
+                    direction: ltr
+        - _id: cd31abee-21b4-460c-96be-1dd4c22a2883
+          type: cardGrid
+          slots:
+            cards:
+            - _id: d77ac2a8-48fc-4cbd-a88e-f0a7dc7d2369
+              type: card
+              parameters:
+                title:
+                  type: text
+                  value: Edit in place
+                content:
+                  type: text
+                  value: Click any text on this page and start typing. The preview
+                    updates as you type.
+            - _id: 976dc430-d6b5-47bc-8d11-c2574a059c98
+              type: card
+              parameters:
+                title:
+                  type: text
+                  value: Add components
+                content:
+                  type: text
+                  value: Use the '+' buttons between components to add sections, cards,
+                    images, videos or a FAQ.
+            - _id: 1325b426-01fe-406c-b864-dacd4dccaee5
+              type: card
+              parameters:
+                title:
+                  type: text
+                  value: Rearrange
+                content:
+                  type: text
+                  locales:
+                    en-US: Drag components in the structure panel on the left to change
+                      the order of the page.
+          parameters:
+            title:
+              type: text
+              value: Try These Actions
+        - _id: ede311f9-b6b9-4724-8bfe-52abe4404087
+          type: text
+          parameters:
+            content:
+              type: text
+              value: 'Next: open Components in the menu to see how the Carousel,
+                Accordion, Images and Personalization pages are built, open Articles
+                for listing and detail pages built from content entries, or change
+                the Header pattern to update the navigation on every page at once.'
+  _locales:
+  - en-US
+  _pattern: 9a0d09c6-6e05-4424-875c-fef893bc73b7
+created: '2026-05-22T10:16:41.704097+00:00'
+modified: '2026-05-22T10:51:06.890056+00:00'
+pattern: false

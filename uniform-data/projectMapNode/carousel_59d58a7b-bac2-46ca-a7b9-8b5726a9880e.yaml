@@ -1,0 +1,9 @@
+id: 59d58a7b-bac2-46ca-a7b9-8b5726a9880e
+name: Carousel
+order: 100
+path: /:locale/carousel
+type: composition
+pathSegment: carousel
+data: {}
+compositionId: 93002d49-0b13-4fa5-b050-af70c1df162f
+projectMapId: 3828ecc0-8088-4983-a764-ba4b1092ac0a

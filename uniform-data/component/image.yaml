@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: image
+name: Image
+icon: image
+parameters:
+  - id: contentGroup
+    name: Content
+    type: group
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - image
+        - title
+        - caption
+  - id: image
+    name: Image
+    type: asset
+    guidance: The main image to display
+  - id: title
+    name: Title
+    type: text
+    guidance: The image title
+    localizable: true
+  - id: caption
+    name: Caption
+    type: text
+    guidance: Optional image caption
+    localizable: true
+  - id: appearanceGroup
+    name: Appearance
+    type: group
+    typeConfig:
+      collapsed: true
+      childrenParams:
+        - aspectRatio
+  - id: aspectRatio
+    name: Shape
+    type: select
+    guidance: Crop of the image. The focal point set on the asset stays in view.
+    typeConfig:
+      editor: segmented-control
+      options:
+        - text: Square
+          value: '1:1'
+        - text: '4:3'
+          value: '4:3'
+        - text: '16:9'
+          value: '16:9'
+      required: false
+categoryId: 9e341b38-52b6-4569-b24e-e945488d2ed8
+description: A simple image component with title and caption
+previewImageUrl: https://i.imgur.com/kCHHWE4.png
+useTeamPermissions: true
+slots: []
+titleParameter: title
+canBeComposition: false
+created: '2026-12-08T17:52:52.098061+00:00'
+updated: '2026-12-08T18:05:15.087397+00:00'

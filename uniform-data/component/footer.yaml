@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: footer
+name: Footer
+icon: border-bottom
+parameters:
+  - id: contentGroup
+    name: Content
+    type: group
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - copyrightText
+  - id: copyrightText
+    name: Copyright Text
+    type: text
+    guidance: Copyright notice or footer text
+    localizable: true
+categoryId: 71244a75-2906-47dc-bf08-ecb810656b7a
+description: Footer with links and copyright text
+previewImageUrl: https://i.imgur.com/uwSDYgC.png
+useTeamPermissions: true
+slots:
+  - id: footerLinks
+    name: Footer Links
+    allowedComponents:
+      - footerNavLink
+    inheritAllowedComponents: false
+    patternsInAllowedComponents: true
+titleParameter: copyrightText
+canBeComposition: false
+created: '2026-12-08T17:52:51.571549+00:00'
+updated: '2026-12-08T18:05:17.09565+00:00'

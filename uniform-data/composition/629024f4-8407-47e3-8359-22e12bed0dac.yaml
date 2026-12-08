@@ -1,0 +1,194 @@
+composition:
+  _name: Accordion
+  _id: 629024f4-8407-47e3-8359-22e12bed0dac
+  _slug: accordion
+  type: page
+  _overrides:
+    629024f4-8407-47e3-8359-22e12bed0dac:
+      parameters:
+        pageTitle:
+          type: text
+          locales:
+            en-US: Accordion
+    629024f4-8407-47e3-8359-22e12bed0dac|bea24f96-81cb-4cd0-ba68-f82bcf404627:
+      slots:
+        $slotSectionItems:
+        - _id: 29cb4199-b9e1-469b-8817-2b906e501db3
+          type: section
+          parameters:
+            title:
+              type: text
+              locales:
+                en-US: Accordion
+            variant:
+              type: select
+              value: hero
+            description:
+              type: richText
+              locales:
+                en-US:
+                  root:
+                    type: root
+                    format: ''
+                    indent: 0
+                    version: 1
+                    direction: ltr
+                    children:
+                    - type: paragraph
+                      format: ''
+                      indent: 0
+                      version: 1
+                      direction: ltr
+                      textStyle: ''
+                      textFormat: 0
+                      children:
+                      - mode: normal
+                        text: 'The same FAQ Section component, used two ways. The
+                          first is built on this page from FAQ Items: add, reorder
+                          or remove questions right here. The second is the FAQ Section
+                          pattern, which loops over FAQ entries, so it shows the same
+                          questions on every page that uses it.'
+                        type: text
+                        style: ''
+                        detail: 0
+                        format: 0
+                        version: 1
+                    - type: paragraph
+                      format: ''
+                      indent: 0
+                      version: 1
+                      direction: ltr
+                      textStyle: ''
+                      textFormat: 0
+                      children:
+                      - mode: normal
+                        text: In both, selecting a question in the component tree
+                          opens it on the page, even though visitors only see one
+                          answer at a time.
+                        type: text
+                        style: ''
+                        detail: 0
+                        format: 0
+                        version: 1
+        - _id: f175b4bd-50fa-4bce-b208-07c2c06c6677
+          type: faqSection
+          parameters:
+            heading:
+              type: text
+              locales:
+                en-US: Built on this page
+            description:
+              type: text
+              locales:
+                en-US: Each question is an FAQ Item in this section. Click + below
+                  the last one to add another, or drag them to change the order.
+            layout:
+              type: select
+              value: split
+          slots:
+            items:
+            - _id: 5ef42d98-f3c4-42ee-9a53-72478feb20ba
+              type: faqItem
+              parameters:
+                question:
+                  type: text
+                  locales:
+                    en-US: How do I add a question?
+                answer:
+                  type: text
+                  locales:
+                    en-US: Select this FAQ Section, then click + under its FAQ Items
+                      in the component tree, or the Add button below the last question
+                      on the page. Choose FAQ Item and type the question and answer.
+            - _id: 1f08c68a-e0e8-4710-9f9d-4d9b9cf42093
+              type: faqItem
+              parameters:
+                question:
+                  type: text
+                  locales:
+                    en-US: Can I change the order?
+                answer:
+                  type: text
+                  locales:
+                    en-US: Yes. Drag a question to a new position in the component
+                      tree. The page updates as you drop it.
+            - _id: 5824924e-35fd-498d-8e06-978a7766cb3d
+              type: faqItem
+              parameters:
+                question:
+                  type: text
+                  locales:
+                    en-US: When should I use entries instead?
+                answer:
+                  type: text
+                  locales:
+                    en-US: When the same questions appear on more than one page. The
+                      section below loops over FAQ entries, so you edit an answer
+                      once and every page that shows it updates.
+        - _id: 117fae8b-ca1f-45ca-b2a7-beb257d10d6a
+          type: section
+          parameters:
+            title:
+              type: text
+              locales:
+                en-US: From FAQ entries
+            variant:
+              type: select
+              value: content
+            description:
+              type: richText
+              locales:
+                en-US:
+                  root:
+                    type: root
+                    format: ''
+                    indent: 0
+                    version: 1
+                    direction: ltr
+                    children:
+                    - type: paragraph
+                      format: ''
+                      indent: 0
+                      version: 1
+                      direction: ltr
+                      textStyle: ''
+                      textFormat: 0
+                      children:
+                      - mode: normal
+                        text: This section is the FAQ Section pattern. Its questions
+                          come from FAQ entries through a $loop over a query. To change
+                          one, open the entry under Content in Uniform, or select
+                          the question here and follow the link to the entry.
+                        type: text
+                        style: ''
+                        detail: 0
+                        format: 0
+                        version: 1
+        - _id: 2564d690-8b3b-48c3-92b0-16b9aab9af07
+          type: faqSection
+          _pattern: eab5925d-7d94-40f1-a166-593439e2804e
+          _dataResources:
+            FAQ Query Content:
+              type: uniformFaqQuery
+              variables:
+                locale: ${locale}
+                search: ''
+                filters: '{"type[eq]":"faq"}'
+                orderBy: name_DESC
+                contentTypes: faq
+          _overridability:
+            hideLockedParameters: true
+    2564d690-8b3b-48c3-92b0-16b9aab9af07:
+      dataResources:
+        FAQ Query Content:
+          type: uniformFaqQuery
+          variables:
+            locale: ${locale}
+            search: ''
+            filters: '{"type[eq]":"faq"}'
+            orderBy: name_DESC
+            contentTypes: faq
+  _locales:
+  - en-US
+  _pattern: 9a0d09c6-6e05-4424-875c-fef893bc73b7
+pattern: false

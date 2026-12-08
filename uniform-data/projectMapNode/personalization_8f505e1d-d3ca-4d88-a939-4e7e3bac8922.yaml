@@ -1,0 +1,9 @@
+id: 8f505e1d-d3ca-4d88-a939-4e7e3bac8922
+name: Personalization
+order: 400
+path: /:locale/personalization
+type: composition
+pathSegment: personalization
+data: {}
+compositionId: cbefa5db-d231-4627-ba56-6e63408b9e4a
+projectMapId: 3828ecc0-8088-4983-a764-ba4b1092ac0a

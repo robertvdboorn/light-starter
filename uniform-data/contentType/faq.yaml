@@ -1,0 +1,33 @@
+id: faq
+name: FAQ
+created: '2026-12-08T17:53:01.389744+00:00'
+updated: '2026-12-08T18:05:21.793858+00:00'
+useTeamPermissions: true
+slugSettings: {}
+fields:
+  - id: contentGroup
+    name: Question
+    type: group
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - question
+        - answer
+  - id: question
+    name: Question
+    type: text
+    guidance: The FAQ question shown in the accordion header
+    localizable: true
+  - id: answer
+    name: Answer
+    type: text
+    guidance: The answer revealed when the accordion item is expanded
+    typeConfig:
+      multiline: true
+    localizable: true
+entryName: question
+description: Frequently asked question with a plain-text answer
+icon: comment
+type: contentType
+permissions: []
+previewConfigurations: []

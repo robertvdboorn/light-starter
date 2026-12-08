@@ -1,0 +1,16 @@
+id: developerAudience
+name: Developer audience
+cap: 1
+crit:
+  op: '&'
+  type: G
+  clauses:
+  - type: QS
+    match:
+      cs: false
+      op: '='
+      rhs: developer
+    queryName: audience
+dur: t
+description: Active while the URL has ?audience=developer
+str: 1

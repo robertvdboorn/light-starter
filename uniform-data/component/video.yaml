@@ -1,0 +1,99 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: video
+name: Video
+icon: play-button-o
+parameters:
+  - id: contentGroup
+    name: Content
+    type: group
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - title
+        - description
+        - video
+  - id: title
+    name: Title
+    type: text
+    guidance: The video title
+    localizable: true
+  - id: description
+    name: Description
+    type: richText
+    guidance: Video description text
+    typeConfig:
+      elements:
+        builtIn:
+          - h1
+          - h2
+          - h3
+          - h4
+          - h5
+          - h6
+          - unorderedList
+          - orderedList
+          - link
+          - quote
+          - code
+          - table
+          - asset
+          - variable
+      required: false
+      formatting:
+        builtIn:
+          - bold
+          - italic
+          - underline
+          - strikethrough
+          - code
+          - superscript
+          - subscript
+      elementsConfig:
+        asset:
+          allowedTypes:
+            - image
+    localizable: true
+  - id: video
+    name: Video
+    type: asset
+    guidance: The video file to display
+    typeConfig:
+      allowedTypes:
+        - video
+  - id: playbackGroup
+    name: Playback
+    type: group
+    guidance: How the video starts and ends.
+    typeConfig:
+      collapsed: true
+      childrenParams:
+        - autoplay
+        - loop
+  - id: autoplay
+    name: Autoplay
+    type: checkbox
+    guidance: >-
+      Starts the video muted as soon as it is visible. Use for short ambient
+      clips, not for videos with speech.
+    typeConfig:
+      required: false
+      trueLabel: 'On'
+      falseLabel: 'Off'
+  - id: loop
+    name: Loop
+    type: checkbox
+    guidance: Restarts the video when it ends.
+    typeConfig:
+      required: false
+      trueLabel: 'On'
+      falseLabel: 'Off'
+categoryId: 9e341b38-52b6-4569-b24e-e945488d2ed8
+description: A simple video component with title and description
+previewImageUrl: https://i.imgur.com/8pjItvd.png
+useTeamPermissions: true
+slots: []
+titleParameter: title
+canBeComposition: false
+created: '2026-12-08T17:52:53.299057+00:00'
+updated: '2026-12-08T18:05:15.647757+00:00'

@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: carouselSlide
+name: Carousel Slide
+icon: image
+parameters:
+  - id: contentGroup
+    name: Content
+    type: group
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - title
+        - description
+        - image
+  - id: title
+    name: Title
+    type: text
+    guidance: The slide's headline, three to ten words. No trailing period.
+    typeConfig:
+      required: true
+    localizable: true
+  - id: description
+    name: Text
+    type: text
+    guidance: One or two sentences under the title that say what the visitor gets.
+    typeConfig:
+      multiline: true
+      linesCount: 3
+    localizable: true
+  - id: image
+    name: Image
+    type: asset
+    guidance: >-
+      Wide image behind the text (16:9 or wider). Set a focal point on the asset
+      so the subject stays in view on phones. Add a description: it becomes the
+      alt text.
+    typeConfig:
+      max: 1
+      allowedTypes:
+        - image
+    localizable: true
+    notLocalizedByDefault: true
+categoryId: 9e341b38-52b6-4569-b24e-e945488d2ed8
+description: One slide of a Carousel, with an image, title, text and buttons.
+previewImageUrl: https://i.imgur.com/2fxstZ2.png
+useTeamPermissions: true
+slots:
+  - id: cta
+    name: CTA
+    maxComponents: 2
+    allowedComponents:
+      - cta
+    inheritAllowedComponents: false
+    patternsInAllowedComponents: true
+titleParameter: title
+canBeComposition: false

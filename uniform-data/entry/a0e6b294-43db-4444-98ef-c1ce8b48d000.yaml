@@ -1,0 +1,28 @@
+created: '2026-05-22T10:00:00+00:00'
+modified: '2026-05-22T12:00:00+00:00'
+pattern: false
+entry:
+  _id: a0e6b294-43db-4444-98ef-c1ce8b48d000
+  _name: How do I run this project locally?
+  _slug: how-do-i-run-this-project-locally
+  type: faq
+  fields:
+    question:
+      type: text
+      locales:
+        en-US: How do I run this project locally?
+    answer:
+      type: text
+      locales:
+        en-US: >-
+          Copy `.env.example` to `.env` and add your project ID and API key
+          (plus the EU URLs if your project is on eu.uniform.app). Run `npm
+          install`, then `npm run uniform:push` to load the components,
+          patterns, entries and pages into Uniform, and `npm run
+          uniform:publish` to publish the Context manifest. Start the site
+          with `npm run dev` and open http://localhost:4271. Canvas uses the
+          preview URL that the push created.
+  _locales:
+    - en-US
+  _overridability:
+    hideLockedParameters: true

@@ -1,0 +1,545 @@
+composition:
+  _name: Personalization
+  _id: cbefa5db-d231-4627-ba56-6e63408b9e4a
+  _slug: personalization
+  type: page
+  _overrides:
+    cbefa5db-d231-4627-ba56-6e63408b9e4a:
+      parameters:
+        pageTitle:
+          type: text
+          locales:
+            en-US: Personalization
+    cbefa5db-d231-4627-ba56-6e63408b9e4a|bea24f96-81cb-4cd0-ba68-f82bcf404627:
+      slots:
+        $slotSectionItems:
+        - _id: 9bed5e21-a3b3-47a4-b309-05467cbfe58c
+          type: section
+          parameters:
+            title:
+              type: text
+              locales:
+                en-US: Personalization
+            variant:
+              type: select
+              value: hero
+            description:
+              type: richText
+              locales:
+                en-US:
+                  root:
+                    type: root
+                    format: ''
+                    indent: 0
+                    version: 1
+                    direction: ltr
+                    children:
+                    - type: paragraph
+                      format: ''
+                      indent: 0
+                      version: 1
+                      direction: ltr
+                      textStyle: ''
+                      textFormat: 0
+                      children:
+                      - mode: normal
+                        text: Personalization, A/B tests and visibility rules work
+                          on any component, without code changes. Each example below
+                          says how to trigger it.
+                        type: text
+                        style: ''
+                        detail: 0
+                        format: 0
+                        version: 1
+        - _id: e2666893-d6e0-4908-b9fb-df847ec1c526
+          type: section
+          parameters:
+            title:
+              type: text
+              locales:
+                en-US: Personalization
+            variant:
+              type: select
+              value: minimal
+            description:
+              type: richText
+              locales:
+                en-US:
+                  root:
+                    type: root
+                    format: ''
+                    indent: 0
+                    version: 1
+                    direction: ltr
+                    children:
+                    - type: paragraph
+                      format: ''
+                      indent: 0
+                      version: 1
+                      direction: ltr
+                      textStyle: ''
+                      textFormat: 0
+                      children:
+                      - mode: normal
+                        text: A Personalization holds variants of a component, each
+                          with criteria on signals. The best match is shown.
+                        type: text
+                        style: ''
+                        detail: 0
+                        format: 0
+                        version: 1
+        - _id: afbe21aa-75e8-4421-8575-f89c0cb4e665
+          type: $personalization
+          parameters:
+            trackingEventName:
+              type: text
+              value: pz-personalization-page
+          slots:
+            pz:
+            - _id: f98e3f6c-a82f-472c-8c77-9472a8d14d29
+              type: section
+              parameters:
+                title:
+                  type: text
+                  locales:
+                    en-US: Hello, developer
+                variant:
+                  type: select
+                  value: callout
+                description:
+                  type: richText
+                  locales:
+                    en-US:
+                      root:
+                        type: root
+                        format: ''
+                        indent: 0
+                        version: 1
+                        direction: ltr
+                        children:
+                        - type: paragraph
+                          format: ''
+                          indent: 0
+                          version: 1
+                          direction: ltr
+                          textStyle: ''
+                          textFormat: 0
+                          children:
+                          - mode: normal
+                            text: You see this variant because the URL has ?audience=developer,
+                              which turns on the Developer audience signal. Select
+                              the Personalization in the component tree to see each
+                              variant and the signal it needs.
+                            type: text
+                            style: ''
+                            detail: 0
+                            format: 0
+                            version: 1
+                $pzCrit:
+                  type: $pzCrit
+                  value:
+                    crit:
+                    - l: developerAudience
+                      r: 0
+                      op: '>'
+                    name: developer
+              slots:
+                cta:
+                - _id: ab1417fb-5b16-4348-a458-2ad65fa60527
+                  type: cta
+                  parameters:
+                    text:
+                      type: text
+                      locales:
+                        en-US: Show the marketer variant
+                    link:
+                      type: link
+                      value:
+                        type: url
+                        path: /personalization?audience=marketer
+                    style:
+                      type: select
+                      value: secondary
+                - _id: 736b94da-2b82-48f7-add5-a0db2d07cf14
+                  type: cta
+                  parameters:
+                    text:
+                      type: text
+                      locales:
+                        en-US: Back to the default
+                    link:
+                      type: link
+                      value:
+                        type: url
+                        path: /personalization
+                    style:
+                      type: select
+                      value: secondary
+            - _id: 48bac364-f102-4929-a375-94a408cb8c4a
+              type: section
+              parameters:
+                title:
+                  type: text
+                  locales:
+                    en-US: Hello, marketer
+                variant:
+                  type: select
+                  value: callout
+                description:
+                  type: richText
+                  locales:
+                    en-US:
+                      root:
+                        type: root
+                        format: ''
+                        indent: 0
+                        version: 1
+                        direction: ltr
+                        children:
+                        - type: paragraph
+                          format: ''
+                          indent: 0
+                          version: 1
+                          direction: ltr
+                          textStyle: ''
+                          textFormat: 0
+                          children:
+                          - mode: normal
+                            text: You see this variant because the URL has ?audience=marketer,
+                              which turns on the Marketer audience signal. Signals
+                              can also use cookies, events, page views, UTM parameters
+                              or data from a CDP.
+                            type: text
+                            style: ''
+                            detail: 0
+                            format: 0
+                            version: 1
+                $pzCrit:
+                  type: $pzCrit
+                  value:
+                    crit:
+                    - l: marketerAudience
+                      r: 0
+                      op: '>'
+                    name: marketer
+              slots:
+                cta:
+                - _id: baedf840-6ecd-41fc-8229-dd2d016e2e5e
+                  type: cta
+                  parameters:
+                    text:
+                      type: text
+                      locales:
+                        en-US: Show the developer variant
+                    link:
+                      type: link
+                      value:
+                        type: url
+                        path: /personalization?audience=developer
+                    style:
+                      type: select
+                      value: secondary
+                - _id: 3b19f6cd-4950-4426-8011-cdc6b50bfa00
+                  type: cta
+                  parameters:
+                    text:
+                      type: text
+                      locales:
+                        en-US: Back to the default
+                    link:
+                      type: link
+                      value:
+                        type: url
+                        path: /personalization
+                    style:
+                      type: select
+                      value: secondary
+            - _id: 17044c27-6d33-442a-ad0a-bf8c51298659
+              type: section
+              parameters:
+                title:
+                  type: text
+                  locales:
+                    en-US: Hello, visitor
+                variant:
+                  type: select
+                  value: callout
+                description:
+                  type: richText
+                  locales:
+                    en-US:
+                      root:
+                        type: root
+                        format: ''
+                        indent: 0
+                        version: 1
+                        direction: ltr
+                        children:
+                        - type: paragraph
+                          format: ''
+                          indent: 0
+                          version: 1
+                          direction: ltr
+                          textStyle: ''
+                          textFormat: 0
+                          children:
+                          - mode: normal
+                            text: 'This is the default variant: it shows when no signal
+                              matches. Add ?audience=developer or ?audience=marketer
+                              to the URL to see the others. In Canvas, select a variant
+                              in the component tree to preview it.'
+                            type: text
+                            style: ''
+                            detail: 0
+                            format: 0
+                            version: 1
+              slots:
+                cta:
+                - _id: 0d720a86-1af5-4b87-90e7-51168bff6eb4
+                  type: cta
+                  parameters:
+                    text:
+                      type: text
+                      locales:
+                        en-US: Developer variant
+                    link:
+                      type: link
+                      value:
+                        type: url
+                        path: /personalization?audience=developer
+                    style:
+                      type: select
+                      value: primary
+                - _id: fdf38e88-f9b4-4003-8ddb-21e8d702f135
+                  type: cta
+                  parameters:
+                    text:
+                      type: text
+                      locales:
+                        en-US: Marketer variant
+                    link:
+                      type: link
+                      value:
+                        type: url
+                        path: /personalization?audience=marketer
+                    style:
+                      type: select
+                      value: secondary
+        - _id: a1850920-3a03-46ae-b780-86d15e91d3ef
+          type: section
+          parameters:
+            title:
+              type: text
+              locales:
+                en-US: A/B test
+            variant:
+              type: select
+              value: minimal
+            description:
+              type: richText
+              locales:
+                en-US:
+                  root:
+                    type: root
+                    format: ''
+                    indent: 0
+                    version: 1
+                    direction: ltr
+                    children:
+                    - type: paragraph
+                      format: ''
+                      indent: 0
+                      version: 1
+                      direction: ltr
+                      textStyle: ''
+                      textFormat: 0
+                      children:
+                      - mode: normal
+                        text: An A/B Test holds variants of a component and splits
+                          visitors between them. Tests are defined under Experience
+                          → Tests.
+                        type: text
+                        style: ''
+                        detail: 0
+                        format: 0
+                        version: 1
+        - _id: c6f96e8f-47b2-4906-a790-c5be71fce592
+          type: $test
+          parameters:
+            test:
+              type: testSelect
+              value: headlineTest
+          slots:
+            test:
+            - _id: 182517bb-2427-417e-8c92-8ca67b89bfca
+              type: section
+              parameters:
+                title:
+                  type: text
+                  locales:
+                    en-US: 'Variant A: publish pages without a deploy'
+                variant:
+                  type: select
+                  value: feature
+                description:
+                  type: richText
+                  locales:
+                    en-US:
+                      root:
+                        type: root
+                        format: ''
+                        indent: 0
+                        version: 1
+                        direction: ltr
+                        children:
+                        - type: paragraph
+                          format: ''
+                          indent: 0
+                          version: 1
+                          direction: ltr
+                          textStyle: ''
+                          textFormat: 0
+                          children:
+                          - mode: normal
+                            text: Every visitor gets one variant at random and keeps
+                              it on later visits. Open this page in a private window
+                              to get a new draw.
+                            type: text
+                            style: ''
+                            detail: 0
+                            format: 0
+                            version: 1
+                align:
+                  type: select
+                  value: center
+                $tstVrnt:
+                  type: testVariant
+                  value:
+                    id: headline-a
+            - _id: 4e0b17eb-9433-41b0-a621-a3b5a1c5ea6b
+              type: section
+              parameters:
+                title:
+                  type: text
+                  locales:
+                    en-US: 'Variant B: editors build pages, developers build components'
+                variant:
+                  type: select
+                  value: feature
+                description:
+                  type: richText
+                  locales:
+                    en-US:
+                      root:
+                        type: root
+                        format: ''
+                        indent: 0
+                        version: 1
+                        direction: ltr
+                        children:
+                        - type: paragraph
+                          format: ''
+                          indent: 0
+                          version: 1
+                          direction: ltr
+                          textStyle: ''
+                          textFormat: 0
+                          children:
+                          - mode: normal
+                            text: Every visitor gets one variant at random and keeps
+                              it on later visits. Open this page in a private window
+                              to get a new draw.
+                            type: text
+                            style: ''
+                            detail: 0
+                            format: 0
+                            version: 1
+                align:
+                  type: select
+                  value: center
+                $tstVrnt:
+                  type: testVariant
+                  value:
+                    id: headline-b
+        - _id: 7a6dd2b4-a928-48f6-9008-3a7f3f98ac31
+          type: section
+          parameters:
+            title:
+              type: text
+              locales:
+                en-US: Visibility rules
+            variant:
+              type: select
+              value: minimal
+            description:
+              type: richText
+              locales:
+                en-US:
+                  root:
+                    type: root
+                    format: ''
+                    indent: 0
+                    version: 1
+                    direction: ltr
+                    children:
+                    - type: paragraph
+                      format: ''
+                      indent: 0
+                      version: 1
+                      direction: ltr
+                      textStyle: ''
+                      textFormat: 0
+                      children:
+                      - mode: normal
+                        text: Any component can have visibility rules. These two check
+                          the Device Type quirk, which this site sets from the window
+                          width.
+                        type: text
+                        style: ''
+                        detail: 0
+                        format: 0
+                        version: 1
+        - _id: 73ed81f9-b86c-4d7d-9df5-e917879e19bd
+          type: text
+          parameters:
+            content:
+              type: text
+              locales:
+                en-US: '📱 Shown on phones only. This text has a visibility rule: Device
+                  Type is Mobile.'
+            align:
+              type: select
+              value: center
+            $viz:
+              type: $viz
+              value:
+                criteria:
+                  clauses:
+                  - op: is
+                    rule: $qk
+                    value: m
+                    source: deviceType
+        - _id: c6a0ce40-d28e-4a8d-9c1e-efb0b1e0e1e7
+          type: text
+          parameters:
+            content:
+              type: text
+              locales:
+                en-US: '🖥️ Hidden on phones. This text has a visibility rule: Device
+                  Type is not Mobile. Make the window narrow to swap the two.'
+            align:
+              type: select
+              value: center
+            $viz:
+              type: $viz
+              value:
+                criteria:
+                  clauses:
+                  - op: '!is'
+                    rule: $qk
+                    value: m
+                    source: deviceType
+  _locales:
+  - en-US
+  _pattern: 9a0d09c6-6e05-4424-875c-fef893bc73b7
+pattern: false

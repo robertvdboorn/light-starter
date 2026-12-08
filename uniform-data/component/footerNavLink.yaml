@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: footerNavLink
+name: Footer Navigation Link
+icon: link
+parameters:
+  - id: contentGroup
+    name: Link
+    type: group
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - text
+        - link
+  - id: text
+    name: Link Text
+    type: text
+    guidance: The text displayed for the footer link
+    localizable: true
+  - id: link
+    name: Link URL
+    type: link
+    guidance: The destination URL for the footer link
+categoryId: 71244a75-2906-47dc-bf08-ecb810656b7a
+description: A navigation link for use in footers
+previewImageUrl: https://i.imgur.com/AHp4n6z.png
+useTeamPermissions: true
+slots: []
+titleParameter: text
+canBeComposition: false
+created: '2026-12-08T17:52:52.523187+00:00'
+updated: '2026-12-08T18:05:14.964213+00:00'

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: header
+name: Header
+icon: border-top
+parameters: []
+categoryId: 71244a75-2906-47dc-bf08-ecb810656b7a
+description: Sticky header with navigation links and a mobile menu
+previewImageUrl: https://i.imgur.com/86qpYIg.png
+useTeamPermissions: true
+slots:
+  - id: navigationLinks
+    name: Navigation Links
+    allowedComponents:
+      - navigationLink
+    inheritAllowedComponents: false
+    patternsInAllowedComponents: true
+canBeComposition: false
+created: '2026-12-08T17:52:53.904921+00:00'
+updated: '2026-12-08T17:52:53.904921+00:00'

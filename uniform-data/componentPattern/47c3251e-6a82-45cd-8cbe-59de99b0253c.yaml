@@ -1,0 +1,126 @@
+composition:
+  _name: Footer Pattern
+  _id: 47c3251e-6a82-45cd-8cbe-59de99b0253c
+  type: footer
+  parameters:
+    copyrightText:
+      type: text
+      locales:
+        en-US: Copyright 2026
+  slots:
+    footerLinks:
+    - _id: 77f7ca69-dec4-4d8e-976a-cfc287767a7c
+      type: footerNavLink
+      parameters:
+        link:
+          type: link
+          value:
+            path: /${locale}
+            type: projectMapNode
+            nodeId: 6fd43f82-6a0e-42f3-bd05-566c6415ed9c
+            projectMapId: 3828ecc0-8088-4983-a764-ba4b1092ac0a
+            dynamicInputValues:
+              locale: ${locale}
+        text:
+          type: text
+          locales:
+            en-US: Home
+      _overridability:
+        hideLockedParameters: true
+    - _id: 5d0f1c6e-2f7a-4b8e-9c3d-1a2b3c4d5e01
+      type: footerNavLink
+      parameters:
+        link:
+          type: link
+          value:
+            path: /${locale}/carousel
+            type: projectMapNode
+            nodeId: 59d58a7b-bac2-46ca-a7b9-8b5726a9880e
+            projectMapId: 3828ecc0-8088-4983-a764-ba4b1092ac0a
+            dynamicInputValues:
+              locale: ${locale}
+        text:
+          type: text
+          locales:
+            en-US: Carousel
+      _overridability:
+        hideLockedParameters: true
+    - _id: 5d0f1c6e-2f7a-4b8e-9c3d-1a2b3c4d5e02
+      type: footerNavLink
+      parameters:
+        link:
+          type: link
+          value:
+            path: /${locale}/accordion
+            type: projectMapNode
+            nodeId: cc8357ce-1021-46e0-9d0a-c7cf3299c963
+            projectMapId: 3828ecc0-8088-4983-a764-ba4b1092ac0a
+            dynamicInputValues:
+              locale: ${locale}
+        text:
+          type: text
+          locales:
+            en-US: Accordion
+      _overridability:
+        hideLockedParameters: true
+    - _id: 86addfa8-5273-42ff-bc9c-8d26d519dc2c
+      type: footerNavLink
+      parameters:
+        link:
+          type: link
+          value:
+            path: /${locale}/images
+            type: projectMapNode
+            nodeId: 86925a2f-efdb-484f-a1a2-cb5c9f49126f
+            projectMapId: 3828ecc0-8088-4983-a764-ba4b1092ac0a
+            dynamicInputValues:
+              locale: ${locale}
+        text:
+          type: text
+          locales:
+            en-US: Images
+      _overridability:
+        hideLockedParameters: true
+    - _id: 5d0f1c6e-2f7a-4b8e-9c3d-1a2b3c4d5e03
+      type: footerNavLink
+      parameters:
+        link:
+          type: link
+          value:
+            path: /${locale}/personalization
+            type: projectMapNode
+            nodeId: 8f505e1d-d3ca-4d88-a939-4e7e3bac8922
+            projectMapId: 3828ecc0-8088-4983-a764-ba4b1092ac0a
+            dynamicInputValues:
+              locale: ${locale}
+        text:
+          type: text
+          locales:
+            en-US: Personalization
+      _overridability:
+        hideLockedParameters: true
+    - _id: 4b7d9d1c-338b-4118-8246-31d364707a9a
+      type: footerNavLink
+      parameters:
+        link:
+          type: link
+          value:
+            path: /${locale}/articles
+            type: projectMapNode
+            nodeId: dfee8dab-fa34-42cc-bd1d-0363ea233c44
+            projectMapId: 3828ecc0-8088-4983-a764-ba4b1092ac0a
+            dynamicInputValues:
+              locale: ${locale}
+        text:
+          type: text
+          locales:
+            en-US: Articles
+      _overridability:
+        hideLockedParameters: true
+  _overridability:
+    hideLockedParameters: true
+  _locales:
+  - en-US
+created: '2025-09-18T10:42:09.154678+00:00'
+modified: '2025-09-18T15:10:40.797027+00:00'
+pattern: true

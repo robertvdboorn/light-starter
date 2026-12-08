@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: cardGrid
+name: Card Grid
+icon: view-grid
+parameters:
+  - id: contentGroup
+    name: Content
+    type: group
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - title
+  - id: title
+    name: Title
+    type: text
+    guidance: The grid section title
+    localizable: true
+  - id: layoutGroup
+    name: Layout
+    type: group
+    guidance: How the cards are arranged.
+    typeConfig:
+      collapsed: true
+      childrenParams:
+        - columns
+  - id: columns
+    name: Columns
+    type: select
+    guidance: Number of cards per row on large screens. Phones always show one column.
+    typeConfig:
+      editor: segmented-control
+      options:
+        - text: '2'
+          value: '2'
+        - text: '3'
+          value: '3'
+        - text: '4'
+          value: '4'
+      required: false
+categoryId: 6aa9e30c-30ab-4a81-8ac2-0655d576d312
+description: A grid layout for displaying multiple cards
+previewImageUrl: https://i.imgur.com/4J20x7t.png
+useTeamPermissions: true
+slots:
+  - id: cards
+    name: Cards
+    allowedComponents:
+      - imageFeature
+      - card
+      - $loop
+    allowAllComponents: false
+    inheritAllowedComponents: false
+    patternsInAllowedComponents: true
+titleParameter: title
+canBeComposition: false
+created: '2026-12-08T17:52:54.152523+00:00'
+updated: '2026-12-08T18:05:16.882374+00:00'

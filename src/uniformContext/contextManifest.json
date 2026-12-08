@@ -1,0 +1,51 @@
+{
+  "project": {
+    "pz": {
+      "sig": {
+        "developerAudience": {
+          "str": 1,
+          "cap": 1,
+          "dur": "t",
+          "crit": {
+            "op": "&",
+            "type": "G",
+            "clauses": [
+              {
+                "type": "QS",
+                "match": {
+                  "cs": false,
+                  "op": "=",
+                  "rhs": "developer"
+                },
+                "queryName": "audience"
+              }
+            ]
+          }
+        },
+        "marketerAudience": {
+          "str": 1,
+          "cap": 1,
+          "dur": "t",
+          "crit": {
+            "op": "&",
+            "type": "G",
+            "clauses": [
+              {
+                "type": "QS",
+                "match": {
+                  "cs": false,
+                  "op": "=",
+                  "rhs": "marketer"
+                },
+                "queryName": "audience"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "test": {
+      "headlineTest": {}
+    }
+  }
+}

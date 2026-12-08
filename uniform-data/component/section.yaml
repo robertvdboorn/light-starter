@@ -1,0 +1,136 @@
+# yaml-language-server: $schema=https://uniform.app/schemas/json-schema/component-definition/v1.json
+$schema: https://uniform.app/schemas/json-schema/component-definition/v1.json
+id: section
+name: Section
+icon: image-text
+parameters:
+  - id: contentGroup
+    name: Content
+    type: group
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - title
+        - description
+  - id: title
+    name: Title
+    type: text
+    guidance: The section title or headline
+    typeConfig:
+      required: true
+    localizable: true
+  - id: description
+    name: Description
+    type: richText
+    guidance: The section description or content
+    typeConfig:
+      elements:
+        builtIn:
+          - h1
+          - h2
+          - h3
+          - h4
+          - h5
+          - h6
+          - unorderedList
+          - orderedList
+          - link
+          - quote
+          - code
+          - table
+          - asset
+          - variable
+      required: false
+      formatting:
+        builtIn:
+          - bold
+          - italic
+          - underline
+          - strikethrough
+          - code
+          - superscript
+          - subscript
+      elementsConfig:
+        asset:
+          allowedTypes:
+            - image
+    localizable: true
+  - id: appearanceGroup
+    name: Appearance
+    type: group
+    guidance: Style, alignment and spacing of the section.
+    typeConfig:
+      collapsed: false
+      childrenParams:
+        - variant
+        - align
+        - spacing
+  - id: variant
+    name: Variant
+    type: select
+    guidance: The visual style and size of the section
+    typeConfig:
+      options:
+        - text: Hero
+          value: hero
+        - text: Content
+          value: content
+        - text: Feature
+          value: feature
+        - text: Testimonial
+          value: testimonial
+        - text: Callout
+          value: callout
+        - text: Minimal
+          value: minimal
+      required: false
+  - id: align
+    name: Alignment
+    type: select
+    guidance: Horizontal alignment of the title, text and buttons.
+    typeConfig:
+      editor: segmented-control
+      options:
+        - icon: align-left
+          text: ''
+          value: left
+        - icon: align-center
+          text: ''
+          value: center
+        - icon: align-right
+          text: ''
+          value: right
+      required: false
+  - id: spacing
+    name: Spacing
+    type: select
+    guidance: >-
+      Space above and below the section. Small for a tight band, large to give
+      the section room.
+    helpText: Empty uses the style's default spacing.
+    typeConfig:
+      editor: slider
+      options:
+        - text: S
+          value: sm
+        - text: M
+          value: md
+        - text: L
+          value: lg
+      required: false
+categoryId: f131d88f-05d5-4b45-ac10-22456aebedb2
+description: A flexible section component that can be used as a hero or content section
+previewImageUrl: https://i.imgur.com/J2nfgpy.png
+useTeamPermissions: true
+slots:
+  - id: cta
+    name: CTA
+    maxComponents: 3
+    allowedComponents:
+      - cta
+    inheritAllowedComponents: false
+    patternsInAllowedComponents: true
+titleParameter: title
+canBeComposition: false
+created: '2026-12-08T17:52:52.90828+00:00'
+updated: '2026-12-08T18:05:15.376318+00:00'
